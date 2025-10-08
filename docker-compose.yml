@@ -10,6 +10,4 @@ services:
     volumes:
       - .:/app
     environment:
-      - SERVER_NAME="http://tempest.local"
-    labels:
-      - "dev.orbstack.domains=tempest.local"
+      - SERVER_NAME=:80

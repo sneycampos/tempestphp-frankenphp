@@ -1,24 +1,20 @@
-<p align="center">
-  <a href="https://tempestphp.com">
-    <img src="https://raw.githubusercontent.com/tempestphp/.github/refs/heads/main/.github/tempest-logo.svg" width="100" />
-  </a>
-</p>
+# TempestPHP + FrankenPHP
 
-<h1 align="center">Tempest scaffold</h1>
-<div align="center">
-  This repository contains the default scaffold for Tempest.
-  <br />
-  The source code for the framework itself can be found at <code><a href="https://github.com/tempestphp/tempest-framework">tempestphp/tempest-framework</a></code>.
-	<br />
-	<br />
-  <pre><div align="center">composer create-project tempest/app</div></pre>
-	<br />
-	<br />
-	<sub>
-		Check out the <a href="https://tempestphp.com">documentation</a>
-		&nbsp;
-		·
-		&nbsp;
-		Join the <a href="https://tempestphp.com/discord">Discord</a> server
-  </sub>
-</div>
+This repository is a minimal TempestPHP application configured to run on [FrankenPHP](https://frankenphp.dev/) using Docker.
+
+It gives you an instant modern PHP dev stack with:
+- PHP 8.4 (FrankenPHP runtime)
+- Composer + common PHP extensions (pdo_mysql, intl, gd, zip, redis, pcntl)
+
+---
+## Build & Run
+First build and start the FrankenPHP container:
+```bash
+docker compose up --build -d
+```
+Logs (follow mode):
+```bash
+docker compose logs -f php
+```
+
+The app should now be available at http://localhost
